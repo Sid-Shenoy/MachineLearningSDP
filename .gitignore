@@ -1,0 +1,33 @@
+# Java / JVM
+*.class
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Build / output directories
+/bin/
+/out/
+/target/
+/build/
+**/target/
+**/build/
+
+# VS Code
+.vscode/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+*~
+*.swp
+*.swo
